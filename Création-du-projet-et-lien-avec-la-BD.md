@@ -13,6 +13,7 @@ _Création du projet symfony :_
 symfony new immobilier --full
 
 _Modification du fichier .env (à la racine) :_
+
 DATABASE_URL="mysql://db_user:db_password@127.0.0.1:3306/db_name?serverVersion=5.7"
 
 _Lien avec la BD :_                
