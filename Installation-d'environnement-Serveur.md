@@ -1,11 +1,12 @@
 **Installation du Serveur**
-apache2
-php > 7.3
-mysql (maria db)
-1 base de données
-phpmyadmin
-Composer
-Symfony
+
+- apache2
+- php > 7.3
+- mysql (maria db)
+   - 1 base de données
+- phpmyadmin
+- Composer
+- Symfony
 
 Pour Windows en local, vous pouvez utiliser un des logiciels suivants 
 - EasyPhp
