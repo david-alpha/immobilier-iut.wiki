@@ -7,7 +7,7 @@ Entrer la commande suivante en modifiant les éléments suivants
 GRANT ALL PRIVILEGES ON database_name.* TO 'username'@'localhost' IDENTIFIED BY ‘123’;
 flush privileges ;
 
-# **# Création du projet symfony **
+#Création du projet symfony
 _Création du projet symfony :_         
 symfony new immobilier --full
 
